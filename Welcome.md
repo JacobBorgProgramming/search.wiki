@@ -1,0 +1,2 @@
+Welcome to the Web:Search wiki!
+The goal of Web:Search is to provide a safe, private, and decluttered search experience. Many search engines track you, record your searches, have adult content, and have ads. We have none of that! Web:Search is a family-friendly search engine.
